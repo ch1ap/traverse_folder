@@ -12,7 +12,7 @@ class Folder:
         遍历指定文件夹，打印该文件夹下所有指定扩展名文件的路径
         """
         for f in os.listdir(folder_path):
-
+            #test_1
             file_path = os.path.join(folder_path, f)
 
             if os.path.isfile(file_path) and f.lower().endswith(extension):
@@ -29,3 +29,4 @@ if os.path.isdir(path):
         Folder.find_files_by_extension(path, extension)
 else:
     logging.error("路径不存在或不是文件夹")
+
